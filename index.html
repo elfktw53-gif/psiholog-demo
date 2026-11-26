@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{компания}} · психолог</title>
+<meta name="description" content="Психолог {{компания}} в {{город}}: понятный подход и цена до встречи, очно или онлайн, запись на своё время без очереди.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="{{компания}} · психолог">
+<meta property="og:title" content="Психолог {{компания}} в {{город}}: понятный подход и цена до встречи">
+<meta property="og:description" content="Первая встреча – знакомство без давления. Подход и цена названы до начала, формат очно или онлайн, приём по записи.">
+<meta property="og:url" content="{{ссылка-сайта}}">
+<meta property="og:image" content="{{ссылка-сайта}}/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 860px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%274%27 y=%274%27 width=%2724%27 height=%2724%27 rx=%2710%27 fill=%27%231f7f74%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%275%27 fill=%27%23f6f8f7%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vibe.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"{{компания}}","description":"Психолог: понятный подход и цена до встречи, очно или онлайн, запись на своё время.","url":"{{ссылка-сайта}}","image":"{{ссылка-сайта}}/assets/og.jpg","telephone":"{{телефон}}","openingHours":"{{часы}}","address":{"@type":"PostalAddress","streetAddress":"{{адрес}}","addressLocality":"{{город}}","addressCountry":"RU"},"priceRange":"от {{цена}} ₽","sameAs":["{{ссылка-карты}}"]}
+</script>
+<style>
+  /* ---- тема: шесть цветов, два шрифта. Палитра А «белый + мягкий бирюзовый» ---- */
+  .v-page {
+    --v-canvas: #f6f8f7; --v-surface: #ffffff;
+    --v-ink: #1c2628; --v-ink-soft: #546367;            /* 5,9:1 на холсте */
+    --v-accent: #1f7f74; --v-accent-ink: #f3fbf9;       /* кнопка 4,6:1 */
+    --v-accent-deep: #176a61;                           /* мелкий акцентный текст: цены, номера вопросов, 6,0:1 */
+    --v-font-display: "Rubik", "Arial Rounded MT Bold", system-ui, sans-serif;
+    --v-font-text: "Manrope", "Segoe UI", system-ui, sans-serif;
+    --v-display-weight: 500;
+    --v-track-tight: -0.02em;
+    --v-shadow-color: 32 62 58;
+    --v-e1: 0 1px 2px rgb(var(--v-shadow-color) / .06), 0 8px 22px rgb(var(--v-shadow-color) / .08);
+    --v-e2: 0 2px 6px rgb(var(--v-shadow-color) / .08), 0 22px 54px rgb(var(--v-shadow-color) / .14);
+    --v-radius: 16px;
+    /* мелкие кегли не ниже 13 и 15 px */
+    --v-t-xs: clamp(0.8125rem, 0.79rem + 0.15vw, 0.85rem);
+    --v-t-sm: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
+    --v-section: clamp(3.5rem, 8vw, 7rem);
+  }
+  html, body { margin: 0; background: #f6f8f7; }
+  .v-page .v-lede { font-weight: 400; }
+  .v-page .v-label { font-weight: 600; }
+  .v-page .v-btn { font-size: var(--v-t-sm); }
+  .nowrap { white-space: nowrap; }
+  .q { color: var(--v-accent-deep); }   /* номер вопроса в лейбле */
+
+  /* ---- шапка: марка, пять вопросов, телефон, одна кнопка ------------------------- */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: var(--v-4);
+    padding: var(--v-3) var(--v-gutter);
+    background: rgb(246 248 247 / 0); transition: background-color .3s var(--v-ease-out), box-shadow .3s var(--v-ease-out); }
+  .bar.is-scrolled { background: rgb(246 248 247 / .86); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--v-hair); }
+  .bar__mark { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: -0.01em; text-decoration: none; display: inline-flex; align-items: center; gap: .5em; min-height: 44px; white-space: nowrap; }
+  .bar__mark i { width: .8em; height: .8em; border-radius: .3em; background: var(--v-accent); display: inline-block; position: relative; flex: none; }
+  .bar__mark i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 34%; height: 34%; margin: -17% 0 0 -17%; border-radius: 50%; background: var(--v-canvas); }
+  .qnav { display: flex; gap: var(--v-5); font-size: var(--v-t-sm); }
+  .qnav a { text-decoration: none; color: var(--v-ink-soft); display: inline-flex; align-items: center; gap: .4em; min-height: 44px; transition: color .16s var(--v-ease-out); }
+  .qnav a b { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xs); color: var(--v-accent-deep); font-variant-numeric: tabular-nums; }
+  @media (hover: hover) and (pointer: fine) { .qnav a:hover { color: var(--v-ink); } }
+  .bar__right { display: flex; align-items: center; gap: var(--v-4); }
+  .bar__tel { text-decoration: none; font-weight: 600; font-size: var(--v-t-sm); color: var(--v-ink); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); white-space: nowrap; }
+  .bar .v-btn { padding: .7em 1.3em; }
+  @media (max-width: 1100px) { .qnav { display: none; } .v-page .hero__pluses { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) {
+    .bar__tel { display: none; }
+    .bar__mark { font-size: 1.1rem; }
+    .bar .v-btn { padding: 0 1em; min-height: 44px; }
+    .bar__right { gap: var(--v-2); }
+  }
+
+  /* ---- 1 · hero: кресло в светлом кабинете, колонка с нотками, текст слева на стене ---- */
+  .hero__back img { position: absolute; max-width: none; width: 112%; height: 112%; left: -6%; top: -6%; object-fit: cover; object-position: 62% 50%; }
+  /* страховка под текст: лёгкая колонка света слева, не затемнение */
+  .hero__col { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    background: linear-gradient(to right, rgb(246 248 247 / .72) 0%, rgb(246 248 247 / .45) 34%, transparent 62%); }
+  .hero__copy { bottom: clamp(3.5rem, 10vh, 7rem); max-width: min(44rem, 88vw); }
+  .hero__label { display: block; margin-bottom: var(--v-4); }
+  /* плашка «демо для заказчика»: палитра сайта, без анимации, на телефоне видна без скролла */
+  .demo-for { display: inline-block; margin: 0 0 var(--v-4); padding: .45em 1em; border-radius: 999px;
+    background: rgb(255 255 255 / .82); border: 1px solid rgb(31 122 99 / .35); backdrop-filter: blur(6px);
+    font-size: var(--v-t-sm); line-height: 1.3; color: var(--v-accent-deep); max-width: 100%; }
+  .hero__copy .v-display { font-size: clamp(2.3rem, 1.3rem + 3.3vw, 4.3rem); line-height: 1.02; max-width: 19ch; }
+  .hero__copy .v-lede { margin-top: var(--v-5); max-width: 40ch; color: var(--v-ink); }
+  /* преимущества на первом экране: две колонки коротких строк, без карточек */
+  .v-page .hero__pluses { margin-top: 1.75rem; display: grid; grid-template-columns: max-content max-content; justify-content: start; gap: var(--v-2) var(--v-5); font-size: var(--v-t-sm); color: var(--v-ink); }
+  .hero__pluses li { display: flex; gap: .55em; align-items: baseline; }
+  .hero__pluses li::before { content: ""; flex: none; width: .55em; height: .55em; border-radius: 50%; background: var(--v-accent); transform: translateY(-.1em); }
+  .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
+  /* нотки из колонки: контейнер ставится JS-ом на колонку в кадре (data-spk на картинке), едет вместе со слоем параллакса */
+  .notes { position: absolute; z-index: 2; width: 0; height: 0; pointer-events: none; }
+  .notes span { position: absolute; left: 0; bottom: 0; font-family: var(--v-font-display); font-weight: 500; font-size: var(--s, 1.9rem); line-height: 1; color: var(--v-accent-deep); opacity: 0; transform: translate(-50%, 0);
+    text-shadow: 0 1px 0 rgb(255 255 255 / .7), 0 0 12px rgb(255 255 255 / .8);
+    animation: note-rise var(--dur, 3.8s) ease-out var(--delay, 0s) infinite; }
+  @keyframes note-rise {
+    0%   { opacity: 0; transform: translate(-50%, 0) scale(.6) rotate(0deg); }
+    12%  { opacity: .95; }
+    70%  { opacity: .55; }
+    100% { opacity: 0; transform: translate(calc(-50% + var(--dx, 0px)), var(--dy, -120px)) scale(1.05) rotate(var(--rot, 0deg)); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .notes span { animation: none; opacity: .75; transform: translate(calc(-50% + var(--dx, 0px)), calc(var(--dy, -120px) * .45)) rotate(var(--rot, 0deg)); }
+    .notes span:nth-child(n + 3) { display: none; }
+  }
+  .hero__tel { text-decoration: none; color: var(--v-ink); font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; gap: .35em; }
+  .hero__tel b { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+  .hero__note { position: absolute; z-index: 3; right: var(--v-gutter); top: clamp(5rem, 14vh, 9rem); text-align: right; display: grid; gap: .25em; max-width: 22ch; }
+  .hero__note .v-nums { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); }
+  .hero__note span:last-child { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  /* вторая реплика: пять вопросов до кресла */
+  .hero__five { bottom: clamp(4.5rem, 14vh, 9rem); max-width: min(40rem, 88vw); }
+  .hero__five .v-display { font-size: var(--v-t-2xl); line-height: 1.04; max-width: 16ch; }
+  .hero__five .v-lede { margin-top: var(--v-4); max-width: 34ch; }
+  .hero__five ol { display: flex; flex-wrap: wrap; gap: .5em .9em; margin-top: var(--v-5); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .hero__five ol li { display: inline-flex; align-items: baseline; gap: .35em; }
+  .hero__five ol b { font-family: var(--v-font-display); font-weight: 500; color: var(--v-accent-deep); font-size: var(--v-t-xs); }
+  @media (max-width: 860px) {
+    .hero__back img { object-position: 50% 78%; }
+    .hero__col { background: linear-gradient(to bottom, rgb(246 248 247 / .55) 0%, rgb(246 248 247 / .25) 45%, transparent 70%); }
+    .hero__copy, .hero__five { bottom: auto; top: clamp(5rem, 10vh, 6.5rem); }
+    .hero__copy .v-display { font-size: clamp(1.9rem, 1.2rem + 3.4vw, 2.6rem); max-width: none; }
+    .hero__copy .v-lede { font-size: var(--v-t-base); margin-top: var(--v-3); max-width: 32ch; }
+    .v-page .hero__pluses { grid-template-columns: 1fr; gap: var(--v-1); margin-top: 1.25rem; }
+    .hero__label { margin-bottom: var(--v-3); }
+    .hero__cta { margin-top: var(--v-4); gap: var(--v-2) var(--v-5); }
+    .notes span { --s: 1.3rem; }
+    .hero__note { display: none; }
+    .hero__five .v-display { font-size: var(--v-t-xl); }
+  }
+
+  /* ---- 2 · вопрос 1 «Будет больно?»: фото слева, доводы справа ----------------------- */
+  /* услуги клиники: «меню» крупной типографикой, строка = услуга + УТП + цена от */
+  .usl__head { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: var(--v-8); align-items: end; margin-bottom: var(--v-6); }
+  .usl__head .v-label { grid-column: 1 / -1; }
+  .usl__head .v-display { font-size: clamp(2rem, 1.2rem + 2.2vw, 3.1rem); }
+  .usl__head .v-label { display: block; margin-bottom: var(--v-3); color: var(--v-accent-deep); }
+  .usl__head p { margin-top: 0; color: var(--v-ink-soft); max-width: 60ch; font-size: var(--v-t-md, 1.125rem); text-wrap: pretty; }
+  .usl__list { list-style: none; margin: 0; padding: 0; counter-reset: usl; border-bottom: 1px solid var(--v-hair); display: grid; grid-template-columns: 3.2rem minmax(0, 1.05fr) minmax(0, 1.35fr) auto; column-gap: var(--v-6); }
+  .usl__list li { counter-increment: usl; position: relative; grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: baseline;
+    padding: var(--v-5) var(--v-4); margin: 0 calc(-1 * var(--v-4)); border-top: 1px solid var(--v-hair); transition: background-color .35s ease, box-shadow .35s ease; }
+  .usl__list li::before { content: counter(usl, decimal-leading-zero); font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-sm); color: var(--v-accent-deep); font-variant-numeric: tabular-nums; }
+  .usl__list h3 { font-family: var(--v-font-display); font-weight: 500; font-size: clamp(1.45rem, 1rem + 1.3vw, 2.1rem); letter-spacing: var(--v-track-tight); line-height: 1.1; text-wrap: balance; transition: transform .35s ease, color .35s ease; }
+  .usl__list p { color: var(--v-ink-soft); max-width: 52ch; text-wrap: pretty; }
+  .usl__list .sum { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); color: var(--v-accent-deep); white-space: nowrap; justify-self: end; text-align: right; }
+  @media (hover: hover) {
+    .usl__list li:hover { border-radius: calc(var(--v-radius) - 6px); background: var(--v-canvas); box-shadow: inset 3px 0 0 var(--v-accent); border-top-color: transparent; }
+    .usl__list li:hover + li { border-top-color: transparent; }
+    .usl__list li:hover h3 { transform: translateX(.35rem); color: var(--v-accent-deep); }
+  }
+  .usl__foot { margin-top: var(--v-7); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--v-5) var(--v-8); }
+  .usl__foot p { color: var(--v-ink-soft); max-width: 62ch; text-wrap: pretty; }
+  @media (max-width: 1000px) {
+    .usl__head { grid-template-columns: 1fr; row-gap: var(--v-4); }
+    .usl__list { display: block; }
+    .usl__list li { grid-template-columns: 2.4rem minmax(0, 1fr) auto; row-gap: var(--v-2); padding: var(--v-4) var(--v-3); margin: 0 calc(-1 * var(--v-3)); }
+    .usl__list p { grid-column: 2 / -1; grid-row: 2; }
+    .usl__list .sum { font-size: var(--v-t-base); }
+  }
+  @media (max-width: 600px) {
+    .usl__list li { grid-template-columns: 2rem minmax(0, 1fr); }
+    .usl__list h3 { font-size: 1.3rem; }
+    .usl__list p { font-size: .95rem; grid-column: 2; grid-row: auto; }
+    .usl__list .sum { grid-column: 2; justify-self: start; min-width: 0; text-align: left; }
+    .usl__foot .v-btn { width: 100%; justify-content: center; }
+  }
+  .pain { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: var(--v-8) var(--v-9); align-items: start; }
+  .pain__fig { aspect-ratio: 3 / 4; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); background: var(--v-surface); max-width: 26rem; position: sticky; top: clamp(5rem, 12vh, 7rem); }
+  .pain__fig .v-layer img { width: 100%; height: 118%; left: 0; top: -9%; object-fit: cover; }
+  .pain__fig figcaption { position: absolute; z-index: 3; left: var(--v-5); right: var(--v-5); top: var(--v-5); font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 26ch; }
+  .pain__copy .v-label { display: block; margin-bottom: var(--v-5); }
+  .pain__copy > p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 46ch; text-wrap: pretty; }
+  .rows { margin-top: var(--v-7); }
+  .rows li { padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--v-1) var(--v-5); align-items: baseline; }
+  .rows li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .rows li > span { grid-row: 1 / span 2; font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-sm); color: var(--v-accent-deep); font-variant-numeric: tabular-nums; padding-top: .2em; white-space: nowrap; }
+  .rows h3 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: -0.01em; line-height: 1.15; }
+  .rows p { color: var(--v-ink-soft); max-width: 48ch; text-wrap: pretty; }
+  .turn { margin-top: var(--v-7); padding: var(--v-5) var(--v-6); border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e1); display: grid; gap: var(--v-3); max-width: 44rem; }
+  .turn .v-label { color: var(--v-accent-deep); }
+  .turn p { font-size: var(--v-t-lg); line-height: 1.35; text-wrap: pretty; }
+  .turn small { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  @media (max-width: 860px) {
+    .pain { grid-template-columns: 1fr; gap: var(--v-6); }
+    .pain__fig { position: relative; top: auto; max-width: 20rem; aspect-ratio: 4 / 5; }
+    .rows h3 { font-size: var(--v-t-base); }
+    .turn { padding: var(--v-5); }
+  }
+
+  /* ---- 3 · вопрос 2 «Что вы будете делать?»: пять шагов вдоль линии, лоток справа ---- */
+  .visit { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: var(--v-8) var(--v-9); align-items: start; }
+  .visit__copy .v-label { display: block; margin-bottom: var(--v-5); }
+  .visit__copy > p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 46ch; text-wrap: pretty; }
+  .steps { margin-top: var(--v-7); position: relative; padding-left: 2.6rem; }
+  .steps::before { content: ""; position: absolute; left: .55rem; top: .6rem; bottom: .6rem; width: 1px; background: var(--v-hair-strong); }
+  .steps li { position: relative; padding: 0 0 var(--v-6); display: grid; gap: var(--v-1); }
+  .steps li:last-child { padding-bottom: 0; }
+  .steps li::before { content: ""; position: absolute; left: -2.6rem; top: .5rem; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--v-canvas); box-shadow: inset 0 0 0 1px var(--v-hair-strong); }
+  .steps li::after { content: ""; position: absolute; left: calc(-2.6rem + .35rem); top: calc(.5rem + .35rem); width: .4rem; height: .4rem; border-radius: 50%; background: var(--v-accent); }
+  .steps h3 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: -0.01em; line-height: 1.15; display: flex; gap: .6em; align-items: baseline; }
+  .steps h3 small { font-family: var(--v-font-text); font-weight: 600; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-accent-deep); }
+  .steps p { color: var(--v-ink-soft); max-width: 46ch; text-wrap: pretty; }
+  .visit__fig { position: sticky; top: clamp(5rem, 12vh, 7rem); aspect-ratio: 4 / 3; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); background: var(--v-surface); }
+  .visit__fig img { width: 100%; height: 100%; object-fit: cover; }
+  .visit__fig figcaption { position: absolute; left: var(--v-5); right: 40%; top: var(--v-5); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-5); margin-top: var(--v-7); }
+  .cta span { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 36ch; text-wrap: pretty; }
+  @media (max-width: 860px) {
+    .visit { grid-template-columns: 1fr; gap: var(--v-6); }
+    .visit__fig { position: relative; top: auto; aspect-ratio: 16 / 11; }
+    .visit__fig figcaption { right: var(--v-5); }
+    .steps h3 { font-size: var(--v-t-base); }
+  }
+
+  /* ---- 4 · вопрос 3 «Сколько это стоит?»: фирменный ход – маршрут из пяти ступеней ------ */
+  .price { height: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--v-8); align-items: center; padding: 5rem var(--v-gutter) var(--v-6); }
+  .price__copy { position: relative; align-self: center; }
+  .price__head .v-label { display: block; margin-bottom: var(--v-5); }
+  .price__head p { margin-top: var(--v-4); color: var(--v-ink-soft); max-width: 40ch; text-wrap: pretty; }
+  .price__stack { position: relative; margin-top: var(--v-7); min-height: 13rem; }
+  .price__item { position: absolute; left: 0; right: 0; top: 0; display: grid; gap: var(--v-2); max-width: 40rem; }
+  .price__item h3 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xl); letter-spacing: -0.015em; line-height: 1.08; display: flex; flex-wrap: wrap; align-items: baseline; gap: .2em .7em; }
+  .price__item h3 .sum { font-size: var(--v-t-lg); color: var(--v-accent-deep); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .price__item p { color: var(--v-ink-soft); max-width: 42ch; text-wrap: pretty; }
+  .price__item .where { display: inline-flex; align-items: center; gap: .5em; margin-top: var(--v-2); font-size: var(--v-t-sm); color: var(--v-ink); }
+  .price__item .where i { width: .6em; height: .6em; border-radius: 50%; background: var(--v-accent); flex: none; }
+  /* формула */
+  .chart { position: relative; justify-self: center; width: min(100%, 34rem); }
+  .chart__svg { width: 100%; height: auto; display: block; }
+  .chart__cap { margin-top: var(--v-3); display: flex; justify-content: space-between; gap: var(--v-4); font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); }
+  .t__base { fill: var(--v-surface); stroke: var(--v-hair-strong); stroke-width: 1.2; transition: opacity .5s var(--v-ease-out), stroke-dasharray .5s; }
+  .t__hi { fill: var(--v-accent); opacity: 0; transition: opacity .55s var(--v-ease-out); transition-delay: calc(var(--i, 0) * 28ms); }
+  /* состояния: s0 знакомство (контур), s1 индивидуальная (вся дорога мягко), s2 онлайн (ступень 2), s3 парная (ступень 3), s4 ритм (дорога пройдена) */
+  .chart.is-s1 .t__hi { opacity: .34; }
+  .chart.is-s2 .t[data-n="s2"] .t__hi { opacity: .95; }
+  .chart.is-s3 .t[data-n="s3"] .t__base { opacity: .28; stroke-dasharray: 4 4; }
+  .chart.is-s4 .t__hi { opacity: 1; }
+  .chart.is-s4 .t__base { stroke: var(--v-accent-deep); }
+  /* кольцо-указатель вокруг активного зуба */
+  .chart .ring { position: absolute; width: 11%; aspect-ratio: 1; border-radius: 50%; box-shadow: 0 0 0 2px var(--v-accent); opacity: 0; transition: opacity .4s var(--v-ease-out), transform .6s var(--v-ease-out); pointer-events: none; transform: translate(-50%, -50%); }
+  .chart.is-s2 .ring, .chart.is-s3 .ring { opacity: 1; }
+  @media (max-width: 860px) {
+    .price { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); gap: var(--v-4); align-items: start; padding: 4.6rem var(--v-gutter) var(--v-5); }
+    .chart { width: min(100%, 22rem); max-height: 38svh; order: -1; justify-self: start; }
+    .chart__svg { max-height: 33svh; width: auto; margin-inline: auto; }
+    .chart__cap { margin-top: var(--v-2); }
+    .price__head .v-label { margin-bottom: var(--v-2); }
+    .price__head p { display: none; }
+    .price__stack { margin-top: var(--v-4); min-height: 12rem; }
+    .price__item h3 { font-size: var(--v-t-lg); }
+    .price__item p { font-size: var(--v-t-sm); max-width: none; }
+  }
+  @media (max-width: 860px) and (max-height: 720px) { .chart__svg { max-height: 28svh; } .price__item p { display: none; } }
+
+  /* ---- 5 · вопрос 4 «Кто будет лечить?»: карточки врачей, фото со спины, стерильность --- */
+  .who__head { max-width: 44rem; }
+  .who__head .v-label { display: block; margin-bottom: var(--v-5); }
+  .who__head p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 46ch; text-wrap: pretty; }
+  .who { margin-top: var(--v-7); display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--v-8) var(--v-9); align-items: start; }
+  .who__fig { position: relative; aspect-ratio: 3 / 4; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); background: var(--v-surface); max-width: 24rem; }
+  .who__fig img { width: 100%; height: 100%; object-fit: cover; }
+  /* два портрета в одной рамке: фото меняется по клику на карточку врача (правка Евгения 19.09.2026) */
+  .v-page .who__ph { position: absolute; inset: 0; transition: opacity .6s var(--v-ease-out), transform .9s var(--v-ease-out); }
+  .v-page .who__ph--2 { opacity: 0; transform: scale(1.04); }
+  .who[data-doc="2"] .who__ph--1 { opacity: 0; transform: scale(1.04); }
+  .who[data-doc="2"] .who__ph--2 { opacity: 1; transform: none; }
+  .who__fig figcaption { position: absolute; left: var(--v-5); right: var(--v-5); top: var(--v-5); font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 24ch; }
+  .docs { display: grid; gap: var(--v-5); }
+  /* tilt пишет transform сам: появление карточек только через opacity, без transition на transform */
+  .docs > .doc { transform: none; transition: opacity .62s var(--v-ease-out); }
+  .doc { display: grid; gap: var(--v-2); padding: var(--v-6); border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e1); }
+  .doc[role="button"] { position: relative; cursor: pointer; transition: box-shadow .35s var(--v-ease-out), opacity .35s var(--v-ease-out); }
+  .doc[role="button"]:not(.is-on) { opacity: .72; }
+  .doc[role="button"].is-on { box-shadow: inset 3px 0 0 var(--v-accent), var(--v-e1); }
+  .doc[role="button"]:focus-visible { outline: 2px solid var(--v-accent); outline-offset: 3px; }
+  @media (hover: hover) { .doc[role="button"]:not(.is-on):hover { opacity: 1; } }
+  .docs > .docs__hint { font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); }
+  .doc--lead { padding: var(--v-7) var(--v-7) var(--v-6); }
+  .doc b { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xl); letter-spacing: -0.015em; line-height: 1.1; }
+  .doc--lead b { font-size: var(--v-t-2xl); }
+  .doc .spec { color: var(--v-ink); }
+  .doc .edu { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .doc .says { margin-top: var(--v-3); padding-top: var(--v-3); border-top: 1px solid var(--v-hair); font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 40ch; text-wrap: pretty; }
+  .clean { margin-top: var(--v-7); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: var(--v-8) var(--v-9); align-items: center; }
+  .clean__fig { position: relative; aspect-ratio: 16 / 10; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); background: var(--v-surface); }
+  .clean__fig img { width: 100%; height: 100%; object-fit: cover; }
+  .clean__fig figcaption { position: absolute; left: var(--v-5); top: var(--v-5); right: 50%; font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .facts li { padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-1); }
+  .facts li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .facts b { font-weight: 600; }
+  .facts span { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 44ch; }
+  .clean__copy h3 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xl); letter-spacing: -0.015em; line-height: 1.1; margin-bottom: var(--v-5); }
+  @media (max-width: 860px) {
+    .who { grid-template-columns: 1fr; gap: var(--v-6); margin-top: var(--v-7); }
+    .who__fig { max-width: 20rem; aspect-ratio: 4 / 5; }
+    .doc { padding: var(--v-5); }
+    .doc--lead { padding: var(--v-6) var(--v-5); }
+    .clean { grid-template-columns: 1fr; gap: var(--v-6); margin-top: var(--v-7); }
+    .clean__fig { aspect-ratio: 16 / 11; }
+    .clean__fig figcaption { right: var(--v-5); }
+  }
+
+  /* ---- 6 · отзывы с Яндекс.Карт (только настоящие, слоты) ------------------------- */
+  @property --r { syntax: "<number>"; inherits: false; initial-value: 0; }
+  .reviews__head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--v-6) var(--v-8); align-items: end; margin-bottom: var(--v-7); }
+  .reviews__head .v-label { display: block; margin-bottom: var(--v-5); }
+  .reviews__rating { display: grid; grid-template-columns: auto auto; gap: var(--v-1) var(--v-4); align-items: center; font-size: var(--v-t-sm); }
+  .reviews__num { grid-row: 1 / span 2; font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-2xl); line-height: 1; color: var(--v-ink); }
+  .reviews__rating a { color: var(--v-ink); display: inline-block; padding-block: .2em; }
+  .reviews__stars { --size: 1.1rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
+    background: linear-gradient(90deg, var(--v-accent) calc(var(--r, 0) / 5 * 100%), var(--v-hair-strong) 0);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
+  .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
+  .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
+  .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
+  .reviews__item--big .reviews__text { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); line-height: 1.35; letter-spacing: -0.01em; }
+  .reviews__text { text-wrap: pretty; }
+  .reviews__meta { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .reviews__meta b { color: var(--v-ink); font-weight: 600; }
+  .reviews__fact { margin-top: var(--v-7); padding-top: var(--v-5); border-top: 1px solid var(--v-hair); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } .reviews__head { grid-template-columns: 1fr; align-items: start; margin-bottom: var(--v-6); } }
+
+  /* ---- 7 · вопрос 5 «Когда можно прийти?»: кабинет вечером за текстом, колонка с нотками, футер внутри сцены --- */
+  .close__back img { position: absolute; max-width: none; width: 112%; height: 112%; left: -6%; top: -6%; object-fit: cover; object-position: 64% 50%; }
+  /* колонка света слева под текст: фото остаётся видно справа (кресло, окно, колонка) */
+  .close__col { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    background: linear-gradient(to right, rgb(246 248 247 / .9) 0%, rgb(246 248 247 / .78) 40%, rgb(246 248 247 / .3) 62%, transparent 78%); }
+  .close { position: relative; z-index: 3; height: 100%; display: grid; grid-template-rows: 1fr auto; padding: 0 var(--v-gutter);
+    background: radial-gradient(60rem 40rem at calc(var(--v-mx, .7) * 100%) calc(var(--v-my, .4) * 100%), rgb(31 127 116 / .12), transparent 60%); }
+  .close__inner { align-self: center; max-width: 46rem; padding-top: var(--v-9); }
+  .close__inner .v-label { display: block; margin-bottom: var(--v-5); }
+  .close__inner .v-display { font-size: var(--v-t-3xl); line-height: 1; max-width: 14ch; }
+  .close__inner p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 40ch; text-wrap: pretty; }
+  .close__btns { margin-top: var(--v-6); display: flex; flex-wrap: wrap; gap: var(--v-3); }
+  .close__meta { margin-top: var(--v-7); display: grid; grid-template-columns: repeat(2, minmax(0, auto)); gap: var(--v-2) var(--v-7); justify-content: start; color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .close__tel { grid-column: 1 / -1; font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xl); text-decoration: none; color: var(--v-ink); display: inline-block; padding-block: .3em; margin-bottom: var(--v-1); letter-spacing: -0.01em; justify-self: start; }
+  .close__meta b { color: var(--v-ink); font-weight: 600; }
+  .close__meta a:not(.close__tel) { color: var(--v-ink); display: inline-block; padding-block: .25em; }
+  .foot { display: grid; grid-template-columns: auto 1fr auto; gap: var(--v-4) var(--v-6); align-items: baseline; margin: 0 calc(-1 * var(--v-gutter)); padding: var(--v-6) var(--v-gutter); border-top: 1px solid var(--v-hair);
+    background: rgb(246 248 247 / .84); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  .foot__warn { grid-column: 1 / -1; color: var(--v-ink); font-weight: 600; letter-spacing: .01em; }
+  @media (max-width: 860px) {
+    .close__back img { object-position: 74% 50%; }
+    .close__col { background: linear-gradient(to bottom, rgb(246 248 247 / .92) 0%, rgb(246 248 247 / .84) 55%, rgb(246 248 247 / .5) 100%); }
+    .close__inner { padding-top: var(--v-8); }
+    .close__inner .v-display { font-size: var(--v-t-2xl); max-width: none; }
+    .close__meta { grid-template-columns: 1fr; gap: var(--v-2); margin-top: var(--v-6); }
+    .close__tel { font-size: var(--v-t-lg); }
+    .foot { grid-template-columns: 1fr; gap: var(--v-2); font-size: var(--v-t-sm); padding: var(--v-5) var(--v-gutter) calc(var(--v-5) + env(safe-area-inset-bottom)); }
+    .foot__more { display: none; }
+  }
+
+  /* ---- вариант первого экрана В: три плана из карточек (психолог) ---- */
+  .hero__back img { width: 116%; height: 116%; left: -8%; top: -8%; }
+  .hero__card { position: absolute; margin: 0; background: var(--v-surface); padding: .55rem; border-radius: 14px; box-shadow: var(--v-e2); }
+  .hero__card img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 8px; }
+  .hero__card--mid { right: 16%; top: 11%; width: 20vw; max-width: 23rem; aspect-ratio: 3 / 4; transform: rotate(3deg); }
+  .hero__card--front { right: 5%; bottom: 10%; width: 15vw; max-width: 17rem; aspect-ratio: 3 / 4; transform: rotate(-3deg); }
+  /* маршрут из пяти ступеней */
+  .chart__path { stroke: var(--v-hair-strong); stroke-width: 2; }
+  .chart__svg text { font-family: var(--v-font-display); font-weight: 500; font-size: 17px; fill: var(--v-ink-soft); }
+  @media (max-width: 860px) {
+    .hero__card--mid { width: 32vw; right: 3%; top: 10%; transform: rotate(2deg); }
+    .hero__card--front { width: 24vw; max-width: 32vw; right: 9%; bottom: auto; top: 33%; transform: rotate(-2deg); }
+    .hero__copy, .hero__five { top: auto; bottom: clamp(2rem, 5vh, 3.5rem); }
+    .hero__copy .v-display { font-size: clamp(1.9rem, 1.2rem + 3.4vw, 2.6rem); max-width: none; }
+    .hero__col { background: linear-gradient(to top, rgb(246 248 247 / .94) 0%, rgb(246 248 247 / .72) 34%, rgb(246 248 247 / .25) 58%, transparent 76%); }
+  }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+
+  <header class="bar">
+    <a class="bar__mark" href="#top"><i aria-hidden="true"></i>{{компания}}</a>
+    <nav class="qnav" aria-label="Пять вопросов до встречи">
+      <a href="#uslugi">Форматы</a>
+      <a href="#bolno"><b>1</b>Будет ли подходить?</a>
+      <a href="#vizit"><b>2</b>Что на встрече?</a>
+      <a href="#ceny"><b>3</b>Сколько стоит?</a>
+      <a href="#vrachi"><b>4</b>Кто ведёт?</a>
+      <a href="#zapis"><b>5</b>Когда прийти?</a>
+    </nav>
+    <div class="bar__right">
+      <a class="bar__tel" href="tel:{{телефон}}">{{телефон}}</a>
+      <a class="v-btn" href="{{ссылка-записи}}" target="_blank" rel="noopener">Записаться</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1 · УЗНАВАНИЕ: три плана из карточек, оффер слева на скорости 1× -->
+    <section id="top" data-v-act="pin" data-v-span="2.6" data-v-drift="#f6f8f7" aria-label="Психолог {{компания}}">
+      <div data-v-stage>
+        <div class="v-layer hero__back" data-v-parallax="-0.3">
+          <picture>
+            <source media="(max-width: 860px)" srcset="assets/hero-m.webp">
+            <!-- data-spk / data-spk-m: где в кадре верх колонки (доли ширины и высоты картинки), туда JS ставит нотки -->
+            <img id="hero-img" src="assets/hero.webp" alt="" width="1920" height="1080" fetchpriority="high" data-spk="0.812 0.545" data-spk-m="0.81 0.655">
+          </picture>
+          <div class="notes" data-notes-for="hero-img" aria-hidden="true">
+            <span style="--delay: 0s;   --dx: -18px; --dy: -130px; --rot: -14deg; --dur: 4.2s">♪</span>
+            <span style="--delay: 1.1s; --dx: 22px;  --dy: -150px; --rot: 12deg;  --dur: 4.6s">♫</span>
+            <span style="--delay: 2.3s; --dx: -6px;  --dy: -115px; --rot: -6deg;  --dur: 3.9s">♪</span>
+            <span style="--delay: 3.2s; --dx: 30px;  --dy: -140px; --rot: 16deg;  --dur: 4.4s">♩</span>
+            <span style="--delay: 0.6s; --dx: 8px;   --dy: -165px; --rot: 8deg;   --dur: 5s">♪</span>
+          </div>
+        </div>
+        <div class="v-layer" data-v-parallax="-0.55">
+          <figure class="hero__card hero__card--mid">
+            <img src="assets/cabinet.webp" alt="Кабинет целиком: кресло у окна, книги, растение" width="1200" height="1600" decoding="async">
+          </figure>
+        </div>
+        <div class="v-layer" data-v-parallax="-0.9">
+          <figure class="hero__card hero__card--front">
+            <img src="assets/doctor.webp" alt="Психолог у кресла в светлом кабинете, спокойное лицо" width="1200" height="1600" decoding="async">
+          </figure>
+        </div>
+        <div class="hero__col" aria-hidden="true"></div>
+
+        <div class="hero__note" data-v-cue="0 0.6 0" data-v-rise="0">
+          <span class="v-label">Приём по записи</span>
+          <span class="v-nums">{{часы}}</span>
+          <span>Своё время, без очереди в коридоре</span>
+        </div>
+
+        <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.8 0 0">
+          <p class="demo-for">Демо для ivamarinaniko · по заказу «Красивый персональный сайт психолога на Tilda»</p>
+          <span class="v-label hero__label">Психолог {{компания}}</span>
+          <h1 class="v-display v-display--xl">Психолог в {{город}}: понятный подход и цена до встречи</h1>
+          <p class="v-lede">Первая встреча – знакомство, а не тест. Подход и цена названы до начала, решение принимаете вы.</p>
+          <ul class="hero__pluses" aria-label="Почему сюда">
+            <li>Цена первой встречи названа до неё</li>
+            <li>Очно или онлайн – как удобно</li>
+            <li>Тихий кабинет: окно, свет, без очередей</li>
+            <li>Приём по записи, в своё время</li>
+          </ul>
+          <div class="hero__cta">
+            <a class="v-btn" href="{{ссылка-записи}}" target="_blank" rel="noopener">Записаться</a>
+            <a class="hero__tel" href="tel:{{телефон}}">или позвоните <b>{{телефон}}</b></a>
+          </div>
+        </div>
+
+        <div class="v-copy v-copy--lead hero__five" data-v-cue="0.64 0.96 0.06 0.04">
+          <h2 class="v-display v-display--lg">Пять вопросов, которые задают до встречи</h2>
+          <p class="v-lede">Отвечаем на них здесь, пока вы дома, а не в коридоре перед дверью.</p>
+          <ol>
+            <li><b>1</b>Будет ли мне подходить?</li>
+            <li><b>2</b>Что будет на встрече?</li>
+            <li><b>3</b>Сколько это стоит?</li>
+            <li><b>4</b>Кто ведёт?</li>
+            <li><b>5</b>Когда можно прийти?</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · ВЫБОР: услуги клиники списком сразу после первого экрана (правка Евгения 19.09.2026) -->
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#ffffff" id="uslugi" aria-label="Форматы работы">
+      <div class="v-wrap usl">
+        <div class="usl__head" data-v-in data-v-stagger="70">
+          <span class="v-label">Форматы</span>
+          <h2 class="v-display v-display--lg">Форматы работы: очно и онлайн</h2>
+          <p>Взрослым и подросткам. По каждому формату – понятные правила: сколько длится встреча, как проходит и сколько стоит.</p>
+        </div>
+        <ol class="usl__list" data-v-in data-v-stagger="55">
+          <li><h3>Первая встреча</h3><p>Знакомство без обязательств: разбираем запрос, подбираем формат и ритм. Решение остаётся за вами.</p><span class="sum v-nums">уточнить</span></li>
+          <li><h3>Индивидуальная консультация</h3><p>Очно в кабинете или онлайн по видео. Пятьдесят минут, разговор в вашем темпе, без оценок.</p><span class="sum v-nums">уточнить</span></li>
+          <li><h3>Онлайн-консультация</h3><p>Из любого города: видео в мессенджере, тот же формат и правила, что очно.</p><span class="sum v-nums">уточнить</span></li>
+          <li><h3>Парная консультация</h3><p>Вместе с партнёром: один разговор на двоих, правила слушать и договариваться.</p><span class="sum v-nums">уточнить</span></li>
+        </ol>
+        <div class="usl__foot" data-v-in data-v-in-self>
+          <p>Не знаете, с чего начать? Начните с короткой встречи-знакомства: разберём запрос и подберём формат.</p>
+          <a class="v-btn v-btn--ghost" href="{{ссылка-записи}}" target="_blank" rel="noopener">Записаться</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · ЦЕНА БЕЗДЕЙСТВИЯ и ПОВОРОТ: «Будет ли мне подходить?» -->
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#eef4f2" id="bolno" aria-label="Вопрос 1: будет ли подходить?">
+      <div class="v-wrap pain">
+        <figure class="pain__fig">
+          <div class="v-layer" data-v-parallax="-0.35">
+            <img src="assets/cabinet.webp" alt="Светлый кабинет: кресло, лампа, окно с дневным светом, растение, всё прибрано" width="1200" height="1600" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Кабинет тихий и светлый. Рассказываете, как есть – без оценок</figcaption>
+        </figure>
+        <div class="pain__copy" data-v-in data-v-stagger="70">
+          <span class="v-label"><span class="q">Вопрос 1</span> · Будет ли мне подходить?</span>
+          <h2 class="v-display v-display--lg">Откладывать тяжелее, чем прийти</h2>
+          <p>Пока вы собираетесь с решением, запрос не исчезает. Вот как небольшая трудность становится большой.</p>
+          <ul class="rows">
+            <li><span>Сейчас</span><h3>Тревога, недосып, повторяющиеся ссоры</h3><p>Масштаб пока не заметен: «переживём», «само пройдёт». Часто замечаем только на второй взгляд.</p></li>
+            <li><span>Через месяцы</span><h3>Проседают сон, работа, отношения</h3><p>Запрос дошёл до повседневности. Разбирать дольше, встреч нужно больше.</p></li>
+            <li><span>Потом</span><h3>Запрос вырос и мешает жить</h3><p>То, с чего можно было начать с одной встречи, стало работой на полгода. Начинать не поздно, но чем раньше – тем короче путь.</p></li>
+          </ul>
+          <div class="turn">
+            <span class="v-label">Поэтому</span>
+            <p>Первая встреча – без давления. Рассказываете, как есть; перед каждым шагом говорим, что дальше: «спросим», «предложим», «остановимся». Если разговор идёт не туда – скажите «стоп», и мы останавливаемся.</p>
+            <small>Это правило кабинета, а не обещание, что станет легко с первой встречи. Честно сказать «сейчас трудно» важнее, чем сказать «всё наладится».</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · ДОКАЗАТЕЛЬСТВО: «Что вы будете делать?» – первый визит по шагам -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#f6f8f7" id="vizit" aria-label="Вопрос 2: что будет на встрече?">
+      <div class="v-wrap visit">
+        <div class="visit__copy" data-v-in data-v-stagger="70">
+          <span class="v-label"><span class="q">Вопрос 2</span> · Что будет на встрече?</span>
+          <h2 class="v-display v-display--lg">Первая встреча – знакомство и разбор. Решений не навязываем</h2>
+          <p>Пять шагов, и после каждого вы понимаете, что происходит. Ни один пункт плана не появляется без вашего согласия.</p>
+          <ol class="steps">
+            <li><h3><small>Шаг 1</small>Знакомство</h3><p>Двадцать минут о вас и вашем запросе: что беспокоит, сколько длится, чего хотелось бы. Это влияет на то, как мы дальше работаем.</p></li>
+            <li><h3><small>Шаг 2</small>Запрос</h3><p>Разбираем ситуацию по порядку: что происходит, когда началось, что уже пробовали.</p></li>
+            <li><h3><small>Шаг 3</small>Подход</h3><p>Как я работаю и чем могу помочь именно в вашей ситуации. Честно: где помогу, а где – нет.</p></li>
+            <li><h3><small>Шаг 4</small>План</h3><p>Формат, ритм встреч и цена – письменно: на бумаге или в сообщении. Итог не меняется по ходу.</p></li>
+            <li><h3><small>Шаг 5</small>Решение</h3><p>Можно начать в эту же неделю, можно забрать план домой и подумать. Давить не будем.</p></li>
+          </ol>
+          <div class="cta">
+            <a class="v-btn" href="{{ссылка-записи}}" target="_blank" rel="noopener">Записаться</a>
+            <span>Первая встреча – знакомство без обязательств. Напишите, что беспокоит, и подберём время.</span>
+          </div>
+        </div>
+        <figure class="visit__fig" data-v-reveal="left" data-v-reveal-at="0.1 0.42">
+          <img src="assets/workplace.webp" srcset="assets/workplace-900.webp 900w, assets/workplace.webp 1600w" sizes="(max-width: 860px) 100vw, 42vw" alt="Место у кресла: чашка чая, вода и плед – всё собрано к встрече" width="1600" height="900" loading="lazy" decoding="async">
+          <figcaption>К встрече всё готово: чай, плед и час, который целиком ваш</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4 · ВЫБОР: «Сколько это стоит?» – фирменный ход, зубная формула -->
+    <section id="ceny" data-v-act="pin" data-v-span="3.2" data-v-drift="#eef4f2" aria-label="Вопрос 3: сколько стоит?">
+      <div data-v-stage>
+        <div class="price">
+          <div class="price__copy">
+            <div class="price__head" data-v-cue="0 1 0 0" data-v-rise="0">
+              <span class="v-label"><span class="q">Вопрос 3</span> · Сколько это стоит?</span>
+              <h2 class="v-display v-display--lg">Цена называется до начала работы</h2>
+              <p>По каждому формату – до первой оплаты. Если по ходу план меняется – останавливаемся, объясняем и согласовываем заново.</p>
+            </div>
+            <div class="price__stack">
+              <div class="price__item" data-v-cue="0 0.22 0 0.04">
+                <h3>Знакомство <span class="sum v-nums">уточнить</span></h3>
+                <p>Разбор запроса, подбор формата и ритма. Письменно: что делаем, в каком порядке, за сколько.</p>
+                <span class="where"><i aria-hidden="true"></i>На маршруте: точка входа, вся дорога перед вами</span>
+              </div>
+              <div class="price__item" data-v-cue="0.2 0.42 0.04 0.04">
+                <h3>Индивидуальная <span class="sum v-nums">уточнить</span></h3>
+                <p>Очно в кабинете или онлайн по видео. Пятьдесят минут, разговор в вашем темпе.</p>
+                <span class="where"><i aria-hidden="true"></i>На маршруте: вся дорога – чаще всего начинают с неё</span>
+              </div>
+              <div class="price__item" data-v-cue="0.4 0.62 0.04 0.04">
+                <h3>Онлайн <span class="sum v-nums">уточнить</span></h3>
+                <p>Из любого города: видео в мессенджере, тот же формат и правила, что очно.</p>
+                <span class="where"><i aria-hidden="true"></i>На маршруте: ступень 2, где бы вы ни были</span>
+              </div>
+              <div class="price__item" data-v-cue="0.6 0.82 0.04 0.04">
+                <h3>Парная <span class="sum v-nums">уточнить</span></h3>
+                <p>Вместе с партнёром: один разговор на двоих, правила слушать и договариваться.</p>
+                <span class="where"><i aria-hidden="true"></i>На маршруте: ступень 3, вдвоём</span>
+              </div>
+              <div class="price__item" data-v-cue="0.8 1 0.04 0">
+                <h3>Работа в ритме <span class="sum v-nums">уточнить</span></h3>
+                <p>Регулярные встречи раз в одну-две недели. План пересматриваем вместе, по ходу.</p>
+                <span class="where"><i aria-hidden="true"></i>На маршруте: вся дорога пройдена</span>
+              </div>
+            </div>
+          </div>
+          <div class="chart" id="chart" aria-hidden="false">
+            <svg class="chart__svg" viewBox="0 0 600 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Маршрут работы: пять ступеней от знакомства до устойчивого ритма">
+<path class="chart__path" d="M 70 455 C 120 400 150 360 195 345 C 250 327 275 392 320 368 C 370 342 400 305 440 255 C 470 217 505 155 530 105" fill="none"/>
+<g class="t" data-n="s1" style="--i:0"><circle class="t__base" cx="70" cy="455" r="26"/><circle class="t__hi" cx="70" cy="455" r="26"/><text x="70" y="461" text-anchor="middle">1</text></g>
+<g class="t" data-n="s2" style="--i:1"><circle class="t__base" cx="195" cy="345" r="26"/><circle class="t__hi" cx="195" cy="345" r="26"/><text x="195" y="351" text-anchor="middle">2</text></g>
+<g class="t" data-n="s3" style="--i:2"><circle class="t__base" cx="320" cy="368" r="26"/><circle class="t__hi" cx="320" cy="368" r="26"/><text x="320" y="374" text-anchor="middle">3</text></g>
+<g class="t" data-n="s4" style="--i:3"><circle class="t__base" cx="440" cy="255" r="26"/><circle class="t__hi" cx="440" cy="255" r="26"/><text x="440" y="261" text-anchor="middle">4</text></g>
+<g class="t" data-n="s5" style="--i:4"><circle class="t__base" cx="530" cy="105" r="26"/><circle class="t__hi" cx="530" cy="105" r="26"/><text x="530" y="111" text-anchor="middle">5</text></g>
+</svg>
+            <span class="ring" id="ring" aria-hidden="true"></span>
+            <div class="chart__cap"><span>Старт</span><span id="chart-cap">Знакомство · точка входа</span><span>Ритм</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · ДОКАЗАТЕЛЬСТВО: «Кто будет лечить?» – врачи (только факты от клиента) и кабинет -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#f6f8f7" id="vrachi" aria-label="Вопрос 4: кто ведёт?">
+      <div class="v-wrap">
+        <div class="who__head" data-v-in data-v-stagger="70">
+          <span class="v-label"><span class="q">Вопрос 4</span> · Кто ведёт?</span>
+          <h2 class="v-display v-display--lg">Психолог, который отвечает на «зачем»</h2>
+          <p>Имя, образование и подход – только то, что подтверждено документами. Ничего лишнего: ни «лучших в городе», ни выдуманного стажа.</p>
+        </div>
+        <div class="who" id="who" data-doc="1">
+          <figure class="who__fig" data-v-reveal="up" data-v-reveal-at="0.12 0.5">
+            <img class="who__ph who__ph--1" src="assets/doctor.webp" alt="Психолог у кресла в светлом кабинете, лицом к вам, спокойное лицо" width="1200" height="1600" loading="lazy" decoding="async">
+                        <figcaption>Психолог, которая объясняет подход до начала и каждый шаг в работе</figcaption>
+          </figure>
+          <div class="docs" data-v-in data-v-stagger="90">
+            <article class="doc doc--lead" data-v-tilt="4">
+              <b>{{психолог 1}}</b>
+              <span class="spec">{{подход 1}}</span>
+              <span class="edu">{{образование 1}}</span>
+              <p class="says">На знакомстве объясняет формат и цену, в работе – каждый шаг. Вопрос «зачем мы это делаем» здесь нормальный, а не неудобный.</p>
+            </article>
+          </div>
+        </div>
+        <div class="clean">
+          <figure class="clean__fig" data-v-reveal="left" data-v-reveal-at="0.12 0.5">
+            <img src="assets/steril.webp" alt="Детали кабинета: книги, растение, чайник на подносе" width="1600" height="900" loading="lazy" decoding="async">
+            <figcaption>В кабинете: книги, растение, чайник – и время, которое целиком ваше</figcaption>
+          </figure>
+          <div class="clean__copy" data-v-in data-v-stagger="70">
+            <h3>Как устроен кабинет</h3>
+            <ul class="facts">
+              <li><b>Конфиденциальность</b><span>Всё, что сказано на встрече, остаётся в кабинете</span></li>
+              <li><b>Ваши границы</b><span>Любую тему можно пропустить. Скажете «не хочу об этом» – переходим дальше</span></li>
+              <li><b>Без диагнозов на первой встрече</b><span>Психолог не ставит медицинских диагнозов: при необходимости направлю к врачу</span></li>
+              <li><b>План и цена письменно</b><span>Бумага или сообщение: что делаем, в каком порядке, за сколько. Это и есть договорённость</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · ДЕЙСТВИЕ: «Когда можно прийти?» – финал держит реплику, футер внутри сцены -->
+    <section data-v-act="pin" data-v-span="1.3" data-v-drift="#f6f8f7" id="zapis" aria-label="Вопрос 5: когда можно прийти?">
+      <div data-v-stage>
+        <div class="v-layer close__back" data-v-parallax="-0.3">
+          <img id="final-img" src="assets/final.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" data-spk="0.812 0.53" data-spk-m="0.812 0.53">
+          <div class="notes" data-notes-for="final-img" aria-hidden="true">
+            <span style="--delay: 0s;   --dx: -16px; --dy: -120px; --rot: -12deg; --dur: 4.4s">♪</span>
+            <span style="--delay: 1.5s; --dx: 20px;  --dy: -140px; --rot: 10deg;  --dur: 4.8s">♫</span>
+            <span style="--delay: 3s;   --dx: 4px;   --dy: -110px; --rot: -6deg;  --dur: 4.1s">♪</span>
+          </div>
+        </div>
+        <div class="close__col" aria-hidden="true"></div>
+        <div class="close" data-v-spotlight>
+          <div class="close__inner">
+            <div data-v-cue="0.04">
+              <span class="v-label"><span class="q">Вопрос 5</span> · Когда можно прийти?</span>
+              <h2 class="v-display v-display--xl">Запишитесь на знакомство</h2>
+              <p>Напишите или позвоните: подберём время, ответим на остальные вопросы и назовём цену первой встречи. Кабинет ждёт.</p>
+              <div class="close__btns">
+                <a class="v-btn" href="{{ссылка-записи}}" target="_blank" rel="noopener" data-v-magnet="0.22" data-v-rise="0">Записаться</a>
+                <a class="v-btn v-btn--ghost" href="tel:{{телефон}}">Позвонить</a>
+              </div>
+            </div>
+            <div class="close__meta" data-v-cue="0.1">
+              <a class="close__tel" href="tel:{{телефон}}">{{телефон}}</a>
+              <span><b>{{адрес}}</b>, {{город}}</span>
+              <span>{{часы}}, приём по записи</span>
+              <span>В мессенджере отвечаем в часы приёма</span>
+              <a href="{{ссылка-карты}}" target="_blank" rel="noopener">Как добраться: кабинет на Яндекс.Картах</a>
+            </div>
+          </div>
+          <footer class="foot">
+            <span>{{компания}} · психолог · {{город}}</span>
+            <span class="foot__more" data-slot-optional>{{юрлицо}} · ИНН {{ИНН}}</span>
+            <span class="foot__warn">Психолог не заменяет врача: при необходимости направлю к психиатру или терапевту.</span>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  // На телефоне пины короче: data-v-span из CSS не поменять, правим атрибут до монтирования.
+  if (window.matchMedia('(max-width: 860px)').matches) {
+    document.getElementById('top').setAttribute('data-v-span', '1.7');
+    document.getElementById('ceny').setAttribute('data-v-span', '2.7');
+  }
+  Vibe.mount(document.querySelector('.v-page'));
+
+  // Шапка: подложка после 40 px прокрутки, чтобы текст секций не просвечивал.
+  (function () {
+    var bar = document.querySelector('.bar'), on = null;
+    function tick() { var s = window.scrollY > 40; if (s !== on) { on = s; bar.classList.toggle('is-scrolled', s); } }
+    window.addEventListener('scroll', tick, { passive: true }); tick();
+  })();
+
+  // Нотки из колонки (hero и финал): контейнер .notes ставится на верх колонки в кадре. Координаты колонки – доли
+  // ширины и высоты картинки (data-spk, на телефоне data-spk-m); пересчёт через object-fit: cover и object-position
+  // самой картинки, поэтому нотки стоят на колонке при любом окне и едут вместе со слоем параллакса.
+  (function () {
+    var M = window.matchMedia('(max-width: 860px)');
+    var items = Array.prototype.slice.call(document.querySelectorAll('.notes[data-notes-for]')).map(function (n) {
+      var img = document.getElementById(n.getAttribute('data-notes-for'));
+      return img ? { n: n, img: img } : null;
+    }).filter(Boolean);
+    function place(it) {
+      var img = it.img, nw = img.naturalWidth, nh = img.naturalHeight;
+      if (!nw || !nh) return;
+      var f = ((M.matches && img.getAttribute('data-spk-m')) || img.getAttribute('data-spk') || '0.8 0.5').split(/\s+/).map(Number);
+      var bw = img.offsetWidth, bh = img.offsetHeight;
+      var pos = getComputedStyle(img).objectPosition.split(/\s+/).map(function (v) { return parseFloat(v) / 100; });
+      var s = Math.max(bw / nw, bh / nh), rw = nw * s, rh = nh * s;
+      var ox = (bw - rw) * (isNaN(pos[0]) ? .5 : pos[0]), oy = (bh - rh) * (isNaN(pos[1]) ? .5 : pos[1]);
+      it.n.style.left = (img.offsetLeft + ox + f[0] * rw).toFixed(1) + 'px';
+      it.n.style.top = (img.offsetTop + oy + f[1] * rh).toFixed(1) + 'px';
+    }
+    function all() { items.forEach(place); }
+    items.forEach(function (it) { if (it.img.complete) place(it); it.img.addEventListener('load', function () { place(it); }); });
+    window.addEventListener('resize', all);
+    window.addEventListener('load', all);
+  })();
+
+  // Фирменный ход: маршрут из пяти ступеней. Пять состояний по --v-p акта «Сколько это стоит?»:
+  // s0 знакомство (контур), s1 индивидуальная (вся дорога мягко), s2 онлайн (ступень 2), s3 парная (ступень 3), s4 ритм (дорога пройдена).
+  // Кольцо-указатель встаёт на активную ступень по её положению в SVG.
+  (function () {
+    var act = document.getElementById('ceny'), chart = document.getElementById('chart'), ring = document.getElementById('ring'), cap = document.getElementById('chart-cap');
+    if (!act || !chart) return;
+    var svg = chart.querySelector('svg');
+    var caps = ['Знакомство · точка входа', 'Индивидуальная · вся дорога', 'Онлайн · ступень 2', 'Парная · ступень 3', 'Ритм · дорога пройдена'];
+    var teeth = [null, null, 's2', 's3', null];
+    var last = -1;
+    function place(n) {
+      var t = n && svg.querySelector('.t[data-n="' + n + '"] .t__base');
+      if (!t) return;
+      var b = t.getBoundingClientRect(), c = svg.getBoundingClientRect();
+      ring.style.left = ((b.left + b.width / 2 - c.left) / c.width * 100).toFixed(2) + '%';
+      ring.style.top = ((b.top + b.height / 2 - c.top) / c.height * 100).toFixed(2) + '%';
+    }
+    function set(s) {
+      if (s === last) return;
+      last = s;
+      for (var i = 0; i < 5; i++) chart.classList.toggle('is-s' + i, i === s);
+      cap.textContent = caps[s];
+      place(teeth[s]);
+    }
+    var live = false, lastP = -1;
+    function tick() {
+      var p = parseFloat(getComputedStyle(act).getPropertyValue('--v-p')) || 0;
+      if (p !== lastP) { lastP = p; set(p < 0.21 ? 0 : p < 0.41 ? 1 : p < 0.61 ? 2 : p < 0.81 ? 3 : 4); }
+      if (live) requestAnimationFrame(tick);
+    }
+    new IntersectionObserver(function (es) { live = es[0].isIntersecting; if (live) tick(); }).observe(act);
+    window.addEventListener('resize', function () { place(teeth[last]); });
+    set(0);
+  })();
+
+  // Врачи: клик (или Enter / пробел) по карточке показывает слева фото этого врача.
+  (function () {
+    var who = document.getElementById('who'); if (!who) return;
+    var cards = who.querySelectorAll('.doc[data-doc]');
+    function pick(card) {
+      who.setAttribute('data-doc', card.getAttribute('data-doc'));
+      cards.forEach(function (c) { var on = c === card; c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    }
+    var fig = who.querySelector('.who__fig');
+    function show() { // на телефоне фото стоит выше карточек: подводим его в экран
+      if (!fig || !window.matchMedia('(max-width: 860px)').matches) return;
+      var r = fig.getBoundingClientRect(); if (r.top < 70 || r.bottom > window.innerHeight) fig.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    cards.forEach(function (c) {
+      c.addEventListener('click', function () { pick(c); show(); });
+      c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(c); } });
+    });
+  })();
+</script>
+</body>
+</html>
